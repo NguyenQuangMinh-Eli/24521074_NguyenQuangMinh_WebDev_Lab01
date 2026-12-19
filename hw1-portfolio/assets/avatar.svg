@@ -1,0 +1,18 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="320" height="320" viewBox="0 0 320 320" role="img" aria-labelledby="avatar-title">
+  <title id="avatar-title">Portrait illustration of Minh Nguyen</title>
+  <defs>
+    <linearGradient id="bg-grad" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#0f172a"/>
+      <stop offset="100%" stop-color="#0369a1"/>
+    </linearGradient>
+  </defs>
+  <rect width="320" height="320" rx="160" fill="url(#bg-grad)"/>
+  <circle cx="160" cy="126" r="56" fill="#e2e8f0"/>
+  <path d="M72 268c8-50 42-80 88-80s80 30 88 80" fill="#e2e8f0"/>
+  <circle cx="160" cy="126" r="46" fill="#f8fafc"/>
+  <rect x="116" y="114" width="34" height="18" rx="6" fill="none" stroke="#0f172a" stroke-width="5"/>
+  <rect x="170" y="114" width="34" height="18" rx="6" fill="none" stroke="#0f172a" stroke-width="5"/>
+  <line x1="150" y1="123" x2="170" y2="123" stroke="#0f172a" stroke-width="5"/>
+  <path d="M142 150c6 8 30 8 36 0" fill="none" stroke="#0f172a" stroke-width="4" stroke-linecap="round"/>
+  <circle cx="160" cy="160" r="154" fill="none" stroke="#38bdf8" stroke-width="4" opacity="0.7"/>
+</svg>
