@@ -1,0 +1,132 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'self'; style-src 'self'; img-src 'self' data:; object-src 'none'; base-uri 'self'; form-action 'self'">
+  <meta name="description" content="Resilient Event Hub with a drift-free UTC ISO 8601 countdown, explicit form state machine, double-submit guard, and XSS-safe rendering.">
+  <title>Resilient Event Hub — Web Engineering Summit 2027</title>
+  <link rel="stylesheet" href="style.css">
+  <script type="module" src="countdown.js"></script>
+  <script type="module" src="event-form.js"></script>
+</head>
+<body>
+  <a href="#main-content" class="skip-link">Skip to main content</a>
+
+  <header class="site-header">
+    <nav class="navbar" aria-label="Primary">
+      <a href="#hero" class="brand-link">WebEng Summit</a>
+      <ul class="nav-links">
+        <li><a href="#schedule">Schedule</a></li>
+        <li><a href="#register">Register</a></li>
+      </ul>
+    </nav>
+  </header>
+
+  <main id="main-content">
+    <section id="hero" class="hero" aria-labelledby="hero-heading">
+      <h1 id="hero-heading">Web Engineering Summit 2027</h1>
+      <p class="hero-copy">
+        A single-day technical conference on semantic architecture, accessible interfaces,
+        and resilient frontend systems. Starts June 15, 2027 at 12:00 UTC.
+      </p>
+
+      <article class="countdown-card" aria-labelledby="countdown-label">
+        <h2 id="countdown-label">Countdown to Kickoff (UTC)</h2>
+        <time id="event-countdown" class="countdown-display" datetime="2027-06-15T12:00:00Z">
+          --d --h --m --s
+        </time>
+      </article>
+    </section>
+
+    <section id="schedule" class="schedule-section" aria-labelledby="schedule-heading">
+      <h2 id="schedule-heading">Keynote Tracks</h2>
+
+      <article class="track-card">
+        <h3>Semantic DOM &amp; Accessibility</h3>
+        <p>Zero div soup, keyboard-first dialogs, and verifiable WCAG 2.2 AA contrast.</p>
+      </article>
+
+      <article class="track-card">
+        <h3>Browser Timing &amp; Resilience</h3>
+        <p>Drift-free scheduling against UTC timestamps and deterministic UI state machines.</p>
+      </article>
+
+      <article class="track-card">
+        <h3>Frontend Security Hardening</h3>
+        <p>Strict CSP headers, eliminating inline handlers, and zero-XSS text rendering.</p>
+      </article>
+    </section>
+
+    <section id="register" class="register-section" aria-labelledby="register-heading">
+      <h2 id="register-heading">Reserve Your Seat</h2>
+
+      <form
+        id="registration-form"
+        class="registration-form"
+        method="POST"
+        action="#"
+        data-state="idle"
+        aria-busy="false"
+        novalidate
+      >
+        <fieldset>
+          <legend>Attendee Information</legend>
+
+          <p class="form-field">
+            <label for="attendee-name">Full Name</label>
+            <input
+              type="text"
+              id="attendee-name"
+              name="name"
+              required
+              minlength="2"
+              maxlength="80"
+              autocomplete="name"
+              aria-describedby="name-hint"
+            >
+            <span id="name-hint" class="field-hint">Required, 2–80 characters.</span>
+          </p>
+
+          <p class="form-field">
+            <label for="attendee-email">Email Address</label>
+            <input
+              type="email"
+              id="attendee-email"
+              name="email"
+              required
+              autocomplete="email"
+              aria-describedby="email-hint"
+            >
+            <span id="email-hint" class="field-hint">Enter a valid email address.</span>
+          </p>
+
+          <p class="form-field">
+            <label for="attendee-note">Topic Interest (Optional)</label>
+            <input
+              type="text"
+              id="attendee-note"
+              name="note"
+              maxlength="120"
+              aria-describedby="note-hint"
+            >
+            <span id="note-hint" class="field-hint">All input is sanitized and rendered safely as text.</span>
+          </p>
+
+          <p class="form-actions">
+            <button type="submit" id="submit-btn" class="btn btn-primary">Register Now</button>
+            <button type="button" id="reset-btn" class="btn btn-secondary">Reset</button>
+          </p>
+        </fieldset>
+
+        <p id="form-state-badge" class="state-badge">State: IDLE</p>
+        <p id="form-status" class="form-status" role="status" aria-live="polite"></p>
+      </form>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <p>&copy; 2026 Lab 01 &mdash; Resilient Event Hub (Zero XSS, Drift-Free UTC Countdown).</p>
+  </footer>
+</body>
+</html>
