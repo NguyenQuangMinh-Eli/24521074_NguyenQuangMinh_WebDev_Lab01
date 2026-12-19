@@ -1,0 +1,102 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'self'; style-src 'self'; img-src 'self' data:; object-src 'none'; base-uri 'self'">
+  <meta name="description" content="Contract-first polyphonic drum kit powered by HTML data-sound attributes, Web Audio API synthesis, repeat-guarded keydown handling, and a FIFO beat recorder.">
+  <title>Drum Kit Engine — Contract-First Web Audio</title>
+  <link rel="stylesheet" href="style.css">
+  <script type="module" src="drum-kit.js"></script>
+</head>
+<body>
+  <a href="#main-content" class="skip-link">Skip to main content</a>
+
+  <header class="site-header">
+    <h1>Drum Kit Engine</h1>
+    <p class="subtitle">Press keys <code>A–F</code> / <code>J–L</code> / <code>;</code> or click pads. Hold-key repeat is throttled.</p>
+  </header>
+
+  <main id="main-content">
+    <section class="pads-section" aria-labelledby="pads-heading">
+      <h2 id="pads-heading">Drum Pads</h2>
+
+      <ul class="pad-grid" role="list">
+        <li>
+          <button type="button" class="drum-pad" data-key="a" data-sound="kick" aria-label="Kick drum, key A">
+            <kbd>A</kbd>
+            <span class="sound-label">Kick</span>
+          </button>
+        </li>
+        <li>
+          <button type="button" class="drum-pad" data-key="s" data-sound="snare" aria-label="Snare drum, key S">
+            <kbd>S</kbd>
+            <span class="sound-label">Snare</span>
+          </button>
+        </li>
+        <li>
+          <button type="button" class="drum-pad" data-key="d" data-sound="hihat-closed" aria-label="Closed hi-hat, key D">
+            <kbd>D</kbd>
+            <span class="sound-label">Hi-Hat</span>
+          </button>
+        </li>
+        <li>
+          <button type="button" class="drum-pad" data-key="f" data-sound="hihat-open" aria-label="Open hi-hat, key F">
+            <kbd>F</kbd>
+            <span class="sound-label">Open Hat</span>
+          </button>
+        </li>
+        <li>
+          <button type="button" class="drum-pad" data-key="j" data-sound="clap" aria-label="Clap, key J">
+            <kbd>J</kbd>
+            <span class="sound-label">Clap</span>
+          </button>
+        </li>
+        <li>
+          <button type="button" class="drum-pad" data-key="k" data-sound="tom-low" aria-label="Low tom, key K">
+            <kbd>K</kbd>
+            <span class="sound-label">Low Tom</span>
+          </button>
+        </li>
+        <li>
+          <button type="button" class="drum-pad" data-key="l" data-sound="tom-high" aria-label="High tom, key L">
+            <kbd>L</kbd>
+            <span class="sound-label">High Tom</span>
+          </button>
+        </li>
+        <li>
+          <button type="button" class="drum-pad" data-key=";" data-sound="rim" aria-label="Rimshot, key Semicolon">
+            <kbd>;</kbd>
+            <span class="sound-label">Rimshot</span>
+          </button>
+        </li>
+      </ul>
+    </section>
+
+    <section class="recorder-section" aria-labelledby="recorder-heading">
+      <h2 id="recorder-heading">FIFO Beat Recorder</h2>
+
+      <menu class="recorder-controls">
+        <li><button type="button" id="btn-record" class="btn btn-record" aria-pressed="false">Record</button></li>
+        <li><button type="button" id="btn-stop" class="btn" disabled>Stop</button></li>
+        <li><button type="button" id="btn-play" class="btn btn-primary" disabled>Play</button></li>
+        <li><button type="button" id="btn-clear" class="btn" disabled>Clear</button></li>
+        <li><button type="button" id="btn-halt" class="btn">Halt Audio (Space)</button></li>
+      </menu>
+
+      <p id="recorder-status" class="recorder-status" role="status" aria-live="polite">
+        Idle. Press Record to capture a timestamped FIFO beat queue.
+      </p>
+
+      <section class="queue-panel" aria-labelledby="queue-heading">
+        <h3 id="queue-heading">Recorded Events (FIFO Queue)</h3>
+        <ol id="beat-log" class="beat-log"></ol>
+      </section>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <p>&copy; 2026 Lab 01 &mdash; Contract-First Drum Kit (Zero External Audio Dependencies).</p>
+  </footer>
+</body>
+</html>
