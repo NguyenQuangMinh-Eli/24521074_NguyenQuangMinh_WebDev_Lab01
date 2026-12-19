@@ -1,0 +1,300 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Production developer portfolio showcasing semantic HTML5, accessible interfaces, modern CSS layouts, and resilient Vanilla JavaScript engineering.">
+  <title>Minh Nguyen — Frontend Engineer Portfolio</title>
+</head>
+<body>
+  <a href="#main-content" class="skip-link">Skip to main content</a>
+
+  <header class="site-header">
+    <nav class="navbar" aria-label="Primary">
+      <a href="#about" class="brand-link">Minh Nguyen</a>
+
+      <button
+        type="button"
+        id="menu-toggle"
+        class="menu-toggle"
+        aria-expanded="false"
+        aria-controls="primary-nav-list"
+      >
+        Menu
+      </button>
+
+      <ul id="primary-nav-list" class="nav-links">
+        <li><a href="#about">About</a></li>
+        <li><a href="#skills">Skills</a></li>
+        <li><a href="#projects">Projects</a></li>
+        <li><a href="#courses">Background</a></li>
+        <li><a href="#contact">Contact</a></li>
+      </ul>
+
+      <button
+        type="button"
+        id="theme-toggle"
+        class="theme-toggle"
+        aria-pressed="false"
+        aria-label="Toggle dark color theme"
+      >
+        Dark Mode
+      </button>
+    </nav>
+  </header>
+
+  <main id="main-content">
+    <section id="about" class="hero" aria-labelledby="hero-heading">
+      <figure class="hero-media">
+        <img
+          src="assets/avatar.svg"
+          alt="Illustrated portrait of Minh Nguyen, Frontend Engineer"
+          width="320"
+          height="320"
+          decoding="async"
+        >
+        <figcaption class="hero-caption">Based in Ho Chi Minh City, Vietnam</figcaption>
+      </figure>
+
+      <article class="hero-content">
+        <h1 id="hero-heading">Minh Nguyen, Frontend Engineer</h1>
+        <p class="hero-pitch">
+          I build accessible, high-performance web applications grounded in semantic HTML5,
+          modern CSS architecture, and resilient Vanilla JavaScript.
+        </p>
+        <ul class="hero-actions">
+          <li><a href="#projects" class="btn btn-primary">Explore Projects</a></li>
+          <li><a href="#contact" class="btn btn-secondary">Get in Touch</a></li>
+        </ul>
+      </article>
+    </section>
+
+    <section id="skills" class="skills-section" aria-labelledby="skills-heading">
+      <h2 id="skills-heading">Technical Skills Matrix</h2>
+
+      <article class="skill-group" aria-labelledby="skill-markup-heading">
+        <h3 id="skill-markup-heading">Markup &amp; Accessibility</h3>
+        <ul class="skill-list">
+          <li>Semantic HTML5 Landmarks</li>
+          <li>WCAG 2.2 AA Contrast &amp; Focus</li>
+          <li>ARIA Patterns &amp; Native Dialog</li>
+          <li>Keyboard-First Navigation</li>
+        </ul>
+      </article>
+
+      <article class="skill-group" aria-labelledby="skill-css-heading">
+        <h3 id="skill-css-heading">Modern CSS Architecture</h3>
+        <ul class="skill-list">
+          <li>Design Tokens &amp; Custom Properties</li>
+          <li>Flexbox (1D) &amp; CSS Grid (2D)</li>
+          <li>Mobile-First Responsive (375px)</li>
+          <li>Automated Light/Dark Schemes</li>
+        </ul>
+      </article>
+
+      <article class="skill-group" aria-labelledby="skill-js-heading">
+        <h3 id="skill-js-heading">JavaScript &amp; Security</h3>
+        <ul class="skill-list">
+          <li>ES6+ Modules &amp; DOM APIs</li>
+          <li>W3C Standard Events</li>
+          <li>Strict Content Security Policy</li>
+          <li>XSS-Safe Text Rendering</li>
+        </ul>
+      </article>
+    </section>
+
+    <section id="projects" class="projects-section" aria-labelledby="projects-heading">
+      <h2 id="projects-heading">Featured Engineering Projects</h2>
+
+      <article class="project-card" data-category="architecture">
+        <header class="card-header">
+          <h3>Production Developer Portfolio</h3>
+          <span class="badge">HTML5 &amp; CSS</span>
+        </header>
+        <p>
+          Zero-dependency portfolio architected with semantic landmarks, strict CSP,
+          WCAG 2.2 AA contrast tokens, and zero cumulative layout shift.
+        </p>
+        <ul class="tag-list" aria-label="Technologies used">
+          <li>Semantic DOM</li>
+          <li>CSS Grid</li>
+          <li>A11y</li>
+        </ul>
+        <footer class="card-footer">
+          <button
+            type="button"
+            class="btn-link"
+            data-project-title="Production Developer Portfolio"
+            data-project-summary="Built with zero generic div containers, sequential headings, verified 4.5:1+ color tokens, and keyboard-first dialog navigation."
+          >
+            Read Case Study
+          </button>
+          <a href="#contact" aria-label="Discuss Production Developer Portfolio">Inquire</a>
+        </footer>
+      </article>
+
+      <article class="project-card" data-category="interactive">
+        <header class="card-header">
+          <h3>Contract-First Drum Kit Engine</h3>
+          <span class="badge">Web Audio</span>
+        </header>
+        <p>
+          Decoupled polyphonic audio engine driven by HTML data-sound contracts,
+          repeat-throttled keydown handlers, and a FIFO timestamped beat recorder.
+        </p>
+        <ul class="tag-list" aria-label="Technologies used">
+          <li>Web Audio API</li>
+          <li>keydown</li>
+          <li>FIFO Queue</li>
+        </ul>
+        <footer class="card-footer">
+          <button
+            type="button"
+            class="btn-link"
+            data-project-title="Contract-First Drum Kit Engine"
+            data-project-summary="Separates HTML data-sound contracts from a standalone polyphonic playback engine and adds a timestamped FIFO beat recorder with clean timer teardown."
+          >
+            Read Case Study
+          </button>
+          <a href="#contact" aria-label="Discuss Contract-First Drum Kit Engine">Inquire</a>
+        </footer>
+      </article>
+
+      <article class="project-card" data-category="resilience">
+        <header class="card-header">
+          <h3>Resilient Event Hub</h3>
+          <span class="badge">State Machine</span>
+        </header>
+        <p>
+          Event landing page featuring a drift-free UTC ISO 8601 countdown timer,
+          explicit registration state machine, double-submit guard, and XSS sanitization.
+        </p>
+        <ul class="tag-list" aria-label="Technologies used">
+          <li>UTC ISO 8601</li>
+          <li>FSM</li>
+          <li>Zero XSS</li>
+        </ul>
+        <footer class="card-footer">
+          <button
+            type="button"
+            class="btn-link"
+            data-project-title="Resilient Event Hub"
+            data-project-summary="Models form submission through Idle, Submitting, Success, and Error states while preventing concurrent submits and neutralizing untrusted input."
+          >
+            Read Case Study
+          </button>
+          <a href="#contact" aria-label="Discuss Resilient Event Hub">Inquire</a>
+        </footer>
+      </article>
+    </section>
+
+    <section id="courses" class="courses-section" aria-labelledby="courses-heading">
+      <h2 id="courses-heading">Engineering Progression</h2>
+
+      <table class="data-table">
+        <caption>Core Web Engineering Milestones</caption>
+        <thead>
+          <tr>
+            <th scope="col">Module</th>
+            <th scope="col">Engineering Focus</th>
+            <th scope="col">Verification Standard</th>
+          </tr>
+        </thead>
+        <tbody>
+          <tr>
+            <td>Semantic HTML5</td>
+            <td>Landmark tree, heading hierarchy, native forms</td>
+            <td>DevTools Accessibility Tree</td>
+          </tr>
+          <tr>
+            <td>Modern CSS</td>
+            <td>Custom properties, Flexbox, Grid, 375px baseline</td>
+            <td>WCAG 2.2 AA &amp; Zero Overflow</td>
+          </tr>
+          <tr>
+            <td>Vanilla ES6+</td>
+            <td>State modeling, W3C events, XSS-safe rendering</td>
+            <td>Strict CSP &amp; Zero Console Errors</td>
+          </tr>
+        </tbody>
+      </table>
+    </section>
+
+    <section id="contact" class="contact-section" aria-labelledby="contact-heading">
+      <h2 id="contact-heading">Contact Me</h2>
+
+      <form id="contact-form" class="contact-form" method="POST" action="#" aria-describedby="form-intro">
+        <p id="form-intro">All fields marked as required must be completed before sending.</p>
+
+        <fieldset>
+          <legend>Project Inquiry Details</legend>
+
+          <p class="form-field">
+            <label for="contact-name">Full Name</label>
+            <input
+              type="text"
+              id="contact-name"
+              name="name"
+              required
+              minlength="2"
+              autocomplete="name"
+              aria-describedby="contact-name-hint"
+            >
+            <span id="contact-name-hint" class="field-hint">Enter at least 2 characters.</span>
+          </p>
+
+          <p class="form-field">
+            <label for="contact-email">Email Address</label>
+            <input
+              type="email"
+              id="contact-email"
+              name="email"
+              required
+              autocomplete="email"
+              aria-describedby="contact-email-hint"
+            >
+            <span id="contact-email-hint" class="field-hint">Use a valid email such as name@example.com.</span>
+          </p>
+
+          <p class="form-field">
+            <label for="contact-message">Message</label>
+            <textarea
+              id="contact-message"
+              name="message"
+              rows="4"
+              required
+              minlength="10"
+              aria-describedby="contact-message-hint"
+            ></textarea>
+            <span id="contact-message-hint" class="field-hint">Share a brief note (at least 10 characters).</span>
+          </p>
+
+          <button type="submit" class="btn btn-primary">Send Message</button>
+        </fieldset>
+
+        <p id="form-status" class="form-status" role="status" aria-live="polite"></p>
+      </form>
+    </section>
+  </main>
+
+  <dialog id="project-dialog" class="project-dialog" aria-labelledby="dialog-title">
+    <article class="dialog-content">
+      <header class="dialog-header">
+        <h2 id="dialog-title">Project Details</h2>
+        <button type="button" id="dialog-close" class="dialog-close" aria-label="Close project details">
+          Close
+        </button>
+      </header>
+      <p id="dialog-summary">Select a project case study to inspect its engineering architecture.</p>
+    </article>
+  </dialog>
+
+  <footer class="site-footer">
+    <address>
+      Contact: <a href="mailto:hello@example.com">hello@example.com</a>
+    </address>
+    <p>&copy; 2026 Minh Nguyen &mdash; Built with Vanilla HTML5, CSS &amp; ES6+.</p>
+    <a href="#main-content" class="back-to-top">Back to top</a>
+  </footer>
+</body>
+</html>
